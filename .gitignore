@@ -1,0 +1,29 @@
+# ------------------------------------------------------------------
+# Infineon 배포물: 저장소에 올리지 않음 (빌드할 때 각자 준비)
+# 이 폴더에 프레임워크를 넣고 빌드해도 실수로 커밋되지 않게 막아 둠
+# ------------------------------------------------------------------
+/0_Src/1_SrvSw/
+/0_Src/4_McHal/
+/0_Src/0_AppSw/Config/
+/1_ToolEnv/
+/Makefile
+
+# 빌드 결과물
+/2_Out/
+*.o
+*.elf
+*.map
+*.sd3
+*.hex
+
+# IDE, 디버거, 버전관리 부산물
+/.svn/
+/.settings/
+/.project
+/.cproject
+*.wsx
+AppKit_*.cfg
+__connection_failed_report__*.txt
+
+# 업로드 전 내부 검토 메모 (저장소에 올리지 않음)
+/_REVIEW_BEFORE_UPLOAD.md
