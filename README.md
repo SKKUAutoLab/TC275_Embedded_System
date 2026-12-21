@@ -50,10 +50,3 @@
 이 저장소만으로는 빌드되지 않습니다.
 연구실 BASIC 프로젝트의 `0_Src/0_AppSw/Tricore` 폴더를 이 저장소의 폴더로 바꿔서 빌드하세요.
 HighTec 컴파일러 라이선스가 필요합니다.
-
-## 라이선스 및 출처 표기
-
-- 다음 파일은 Infineon 템플릿 또는 iLLD 데모에서 출발해 연구실에서 고친 파일입니다. 파일 머리말의 Infineon 저작권 문구는 그대로 둡니다.
-  `Main/Cpu0_Main.c`, `Main/Cpu1_Main.c`, `Main/Cpu2_Main.c`, `Main/CpuX_Main.h`,
-  `System/System_ISR_Priority.h`, `Device_Driver/Driver_IO/Peripherals_PWM.c`, `Peripherals_PWM.h`
-- 그 밖의 파일 작성자는 각 파일 머리말에 적혀 있습니다.
