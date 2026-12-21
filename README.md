@@ -2,9 +2,6 @@
 
 성균관대학교 Automation Lab에서 Infineon AURIX TC27x(TC275D)용으로 작성한 애플리케이션 소프트웨어입니다.
 
-이 저장소에는 **연구실에서 작성한 코드(`0_Src/0_AppSw/Tricore`)만** 들어 있습니다.
-Infineon iLLD(HAL), Service SW, 빌드 프레임워크는 Infineon 배포물이므로 포함하지 않았습니다. 빌드하려면 아래 [빌드 방법](#빌드-방법)대로 직접 준비해야 합니다.
-
 ## 포함 범위
 
 | 포함 | 제외 (Infineon 배포물, 각자 준비) |
